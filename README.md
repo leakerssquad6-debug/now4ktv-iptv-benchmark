@@ -28,6 +28,7 @@ No measured ranking is published in this README yet. Results will be added to `d
 | Path | Purpose |
 |---|---|
 | `docs/index.md` | Technical article: how the benchmark works |
+| `docs/best-iptv-service.md` | Reader guide: 7 checks before subscribing to a provider |
 | `scripts/check-iptv.mjs` | Node.js M3U checker (built-in modules only) |
 | `data/providers.csv` | Data template + verified competitor facts |
 | `PUBLISH_CHECKLIST.md` | GitHub publication and compliance checklist |
