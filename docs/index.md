@@ -38,6 +38,10 @@ node scripts/check-iptv.mjs path/to/playlist.m3u
 
 Exit codes: `0` when at least 80% of streams are online, `1` at 50–79%, `2` below 50%.
 
+## Reader guide
+
+For a reader-facing checklist that applies this protocol before subscribing, see [Best IPTV Service: 7 Checks That Beat Marketing Claims](https://leakerssquad6-debug.github.io/now4ktv-iptv-benchmark/best-iptv-service.html).
+
 ## What we do not publish
 
 - Stars, reviews, or trial claims that cannot be traced to a dated source.
