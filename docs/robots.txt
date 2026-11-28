@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leakerssquad6-debug.github.io/now4ktv-iptv-benchmark/sitemap.xml
