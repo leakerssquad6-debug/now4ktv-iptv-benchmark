@@ -1,0 +1,11 @@
+subject,field,value,provenance,source_url
+zhi35/iptv,project_type,Open-source IPTV source list (M3U + EPG XML),Measured (GitHub page read via Zirek browser),https://github.com/zhi35/iptv
+zhi35/iptv,stars,495,Measured (GitHub page read via Zirek browser),https://github.com/zhi35/iptv
+zhi35/iptv,forks,43,Measured (GitHub page read via Zirek browser),https://github.com/zhi35/iptv
+zhi35/iptv,watchers,4,Measured (GitHub page read via Zirek browser),https://github.com/zhi35/iptv
+zhi35/iptv,update_frequency,daily (user-provided description),User-provided,https://github.com/zhi35/iptv
+zhi35/iptv,ipv6_support,yes (user-provided description),User-provided,https://github.com/zhi35/iptv
+Now4KTV,canonical_url,https://www.now4ktv.com,User-provided,https://www.now4ktv.com
+Now4KTV,channels_count,[needs measurement],N/A,
+Now4KTV,peak_hour_stability,[needs measurement],N/A,
+Now4KTV,price_monthly,[see official site],N/A,https://www.now4ktv.com
